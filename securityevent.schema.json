@@ -22,17 +22,18 @@
             "type": "string",
             "description": "Monitoring Source from Shop Security",
             "enum": [
-                "Organizational Cloudtrail",
-                "Organizational Guard Duty",
-                "IAM Access Analyzer",
-                "IRIS Heartbeat",
-                "Test Data Source",
                 "Cloud Configuration",
-                "Wiz Vulnerability",
+                "Content-Security-Policy Violation",
                 "DomainProtect Alias Checker",
+                "GHAS Code Scanning",
                 "GHAS Dependabot",
                 "GHAS Secret Scanning",
-                "GHAS Code Scanning"
+                "IAM Access Analyzer",
+                "IRIS Heartbeat",
+                "Organizational Cloudtrail",
+                "Organizational Guard Duty",
+                "Test Data Source",
+                "Wiz Vulnerability"
             ]
         },
         "severity": {
