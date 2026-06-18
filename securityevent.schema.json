@@ -6,7 +6,7 @@
     "type": "object",
     "properties": {
         "eventFormatVersion": {
-            "const": "2024-04-30"
+            "const": "2026-06-18"
         },
         "eventId": {
             "type": "string",
